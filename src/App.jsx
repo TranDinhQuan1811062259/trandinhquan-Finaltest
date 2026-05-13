@@ -5,8 +5,6 @@ function App() {
   const [todos, setTodos] = useState([]);
   const [inputValue, setInputValue] = useState('');
   const [currentTab, setCurrentTab] = useState('All');
-
-  // Thêm Task mới
   const addTodo = (e) => {
     e.preventDefault();
     if (!inputValue.trim()) return;
@@ -19,7 +17,6 @@ function App() {
     setInputValue('');
   };
 
-  // Đánh dấu hoàn thành/chưa hoàn thành
   const toggleTodo = (id) => {
     const newTodos = todos.map(todo => {
       if (todo.id === id) {
@@ -40,14 +37,12 @@ function App() {
   const filteredTodos = todos.filter(todo => {
     if (currentTab === 'Active') return todo.active === true;
     if (currentTab === 'Completed') return todo.active === false;
-    return true; // Tab All
+    return true;
   });
 
   return (
     <div className="container">
       <h1>#todo</h1>
-      
-      {/* Tab Navigation */}
       <div className="tabs">
         {['All', 'Active', 'Completed'].map(tab => (
           <button 

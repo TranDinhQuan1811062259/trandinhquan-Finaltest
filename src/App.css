@@ -54,8 +54,6 @@ h1 {
   background-color: #2f80ed;
   border-radius: 4px 4px 0 0;
 }
-
-/* Form nhập liệu */
 .add-form {
   display: flex;
   gap: 20px;
@@ -67,8 +65,8 @@ h1 {
   padding: 12px 15px;
   border: 1px solid #bdbdbd;
   border-radius: 12px;
-  background-color: white; /* Nền trắng */
-  color: #333 !important;  /* Ép màu chữ thành đen đậm để nhìn rõ */
+  background-color: white; 
+  color: #333 !important; 
   font-size: 14px;
   outline: none;
 }
